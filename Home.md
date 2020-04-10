@@ -6,7 +6,12 @@ Welcome to the DP1_Project_PassTask4 wiki!
 For our team, all the members were taking the unit, SWE20001 Development Project 1 - Tools and Practices. There is a total of three members in the team which are Joey Tan Tzy Wei (101214653), Chan Kwang Yung (101215067) and Desmond Sim Wei Jiunn (101214462). The team is required to experience the value of a clear and focused meeting process which means the team will have a meeting using a specified process that aims to improve the productivity and analyze the project, the team also required to utilize tools that support it. For this project meeting, there are several roles that are going to distribute among the team and work for the roles respectively. For example, one of the roles will be taken by one of the team members is the Chair as known as the Team Leader. The jobs for the chair are responsible for the project meeting as in following the meeting process steps and chairs the meeting. Other than that, the team leader also needs to circulate the agenda before the meeting. Next, the other role for the project meeting task will be the Minute taker as known as the Deputy Team Leader which needs to records the meeting and take part and is responsible for the circulation of meeting minutes as well as the agenda for the meeting. Moreover, one of the team members will be the normal member and also acted as secretary to assist the team in every work or task since the project meeting task only has two roles in it. Within the several roles, Chan Kwang Yung plays the roles of the Chair, Joey Tan Tzy Wei act as the Minute Take and lastly, Desmond Sim Wei Jiunn will be the Secretary or normal member.
 
 
-## Goal 
+## Goal / Instruction
+
+Within the task, the team will be able to understand the program on how it works by analyzing the project. The team needs to test the current which is the original program to find whether which part of the codes does and the function of it. Other than that, the team also needs to work together by following the meeting process steps that have been given to find any issues or bugs appear within the current program.
+Next, the team also have to create a new repository in Github for the program and it is set as public 
+
+
 
 # Code (Snake Game)
 The code is complete and functional but it is not perfect. Ideas and improvement can be added into the code to make it better.
