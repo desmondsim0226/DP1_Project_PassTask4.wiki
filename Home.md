@@ -28,6 +28,7 @@ Next, the team also has to create a new repository in Github for the program and
                 }
 
 * Example 1.2:
+
                 Position food;
                 do
                 {
