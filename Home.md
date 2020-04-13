@@ -45,3 +45,10 @@ Naming
 * Variable names are consistent and has the same naming scheme
 * Variable name will start will lower case letters
 * Variable name with 2 words will either get separated with underscore(_) or the second letter starts with upper case letter
+* Example:
+
+            byte down = 2;
+            byte up = 3;
+            int lastFoodTime = 0;
+            int foodDissapearTime = 8000;
+            int negativePoints = 0;
