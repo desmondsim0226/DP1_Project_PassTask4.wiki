@@ -21,12 +21,12 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
 
 # Coding Standards
 Code formatting
-Indent codes to separate and show where the control structures such as loop
-Functions in the same page are separated with whitebars 
-Codes will a have comments to explain the functions
+* Indent codes to separate and show where the control structures such as loop
+* Functions in the same page are separated with whitebars 
+* Codes will a have comments to explain the functions
 
 
 Naming
-Variable names are consistent and has the same naming scheme
-Variable name will start will lower case letters
-Variable name with 2 words will either get separated with underscore(_) or the second letter starts with upper case letter
+* Variable names are consistent and has the same naming scheme
+* Variable name will start will lower case letters
+* Variable name with 2 words will either get separated with underscore(_) or the second letter starts with upper case letter
