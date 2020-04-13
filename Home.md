@@ -27,6 +27,7 @@ Next, the team also has to create a new repository in Github for the program and
                 //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
                 }
 
+
                 Position food;
                 do
                 {
