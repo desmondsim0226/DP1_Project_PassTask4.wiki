@@ -14,6 +14,7 @@ Next, the team also has to create a new repository in Github for the program and
 ## Bugs of the Game Code
 * The code is put together, didn't separate the attributes and behavior.
 * Example:
+
                      struct Position
                          {
                             public int row;
@@ -25,6 +26,7 @@ Next, the team also has to create a new repository in Github for the program and
                          }
                            //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
     }
+
 
 * Attribute should code at other file (create and differentiate parameters, property and access modifiers.)
 
