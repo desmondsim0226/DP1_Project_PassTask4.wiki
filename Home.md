@@ -13,6 +13,7 @@ Next, the team also has to create a new repository in Github for the program and
 
 ## Bugs of the Game Code
 -Everything put together, dint separate the attributes and behaviour
+
 -Attribute should code at other file (create and differentiate parameters, property and access modifiers.)
 
 
