@@ -25,6 +25,7 @@ Code formatting
 * Functions in the same page are separated with whitebars 
 * Codes will a have comments to explain the functions
 * Example:
+
             `foreach (Position obstacle in obstacles)
             {
                 Console.ForegroundColor = ConsoleColor.Cyan;
