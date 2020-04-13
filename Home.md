@@ -27,6 +27,17 @@ Next, the team also has to create a new repository in Github for the program and
                 //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
                 }
 
+                Position food;
+                do
+                {
+                    food = new Position(randomNumbersGenerator.Next(0, Console.WindowHeight),
+                    randomNumbersGenerator.Next(0, Console.WindowWidth));
+                }
+                while (snakeElements.Contains(food) || obstacles.Contains(food));
+                Console.SetCursorPosition(food.col, food.row);
+                Console.ForegroundColor = ConsoleColor.Yellow;
+                Console.Write("@");
+
 
 * Attribute should code at other file (create and differentiate parameters, property and access modifiers.)
 
