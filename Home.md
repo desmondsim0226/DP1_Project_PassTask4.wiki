@@ -24,7 +24,21 @@ Code formatting
 * Indent codes to separate and show where the control structures such as loop
 * Functions in the same page are separated with whitebars 
 * Codes will a have comments to explain the functions
+* Example:
+            foreach (Position obstacle in obstacles)
+            {
+                Console.ForegroundColor = ConsoleColor.Cyan;
+                Console.SetCursorPosition(obstacle.col, obstacle.row);
+                Console.Write("=");
+            }
 
+            Queue<Position> snakeElements = new Queue<Position>();
+            for (int i = 0; i <= 5; i++)
+            {
+                snakeElements.Enqueue(new Position(0, i));
+            }
+
+    The function is separated by whitespace with proper indent.
 
 Naming
 * Variable names are consistent and has the same naming scheme
