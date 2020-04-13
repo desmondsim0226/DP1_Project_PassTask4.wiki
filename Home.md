@@ -13,7 +13,7 @@ Next, the team also has to create a new repository in Github for the program and
 
 ## Bugs of the Game Code
 * The code is put together, didn't separate the attributes and behavior.
-* Example:
+* Example 1.1:
 
                 struct Position
                 {
@@ -27,7 +27,7 @@ Next, the team also has to create a new repository in Github for the program and
                 //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
                 }
 
-
+* Example 1.2:
                 Position food;
                 do
                 {
