@@ -12,7 +12,9 @@ For the project title, it is provided and named as Snake. Within the task, the t
 Next, the team also has to create a new repository in Github for the program and it is set as public which is required for creating a wiki page. The wiki page consists of a simple introduction to the game and project details. Moreover, the Wiki page also used to document the issues discovered and the changes made of the team. Furthermore, the team are required to document the state of the current code base which means adding some comments to the codes that have been found any issues or bugs and produce a report to explain what each part of the code's function. To sum up, these are our team's goal that the team will need to achieve it together by showing the involvement of each team member and individual contribution to the project.
 
 ## Bugs of the Game 
-Every game got its own bugs.
+Everything put together, dint separate the attributes and behaviour
+Attribute should code at other file (create and differentiate parameters, property and access modifiers.)
+
 
 # Code (Snake Game)
 The code is complete and functional but it is not perfect. Ideas and improvement can be added into the code to make it better.
