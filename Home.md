@@ -11,7 +11,7 @@ A total of three members are involved in this project which are Joey Tan Tzy Wei
 The team is given the project titled, Snake. The team is tasked to understand the program and how it works by analyzing the codes slowly. The team needs to test the current program to find any errors, bugs or missing parts of the program. All of this will have to be done through an official meeting where there will be agendas to be met and minutes to be taken down.
 Next, the team also has to create a new repository in Github for the program. The wiki page consists of a simple introduction to the game and project details. Moreover, the Wiki page also used to document the issues discovered and the changes made of the team. Furthermore, the team is required to add some comments to the codes to give some explanations and possibly some issues or bugs and produce a report from it. All in all, these are the team's goal will require the team to show involvement of each team member in contributing for the project.
 
-## Bugs of the Game Code
+# Bugs of the Game Code
 
 
 
