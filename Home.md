@@ -15,7 +15,7 @@ Next, the team also has to create a new repository in Github for the program and
 * The code is put together, didn't separate the attributes and behavior.
 * Example:
 
-  struct Position
+                struct Position
                 {
                    public int row;
                    public int col;
@@ -24,7 +24,7 @@ Next, the team also has to create a new repository in Github for the program and
                    this.row = row;
                    this.col = col;
                 }
-                  //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
+                //this is a structure type entity which holds the data for various positions which will be used as the coordinates on the console screen
                 }
 
 
