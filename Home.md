@@ -37,7 +37,7 @@ The code is complete and functional but it is not perfect. Ideas and improvement
 The code is a Snake Game whereby the player takes control of a snake to avoid obstacles and eat as much food as possible.
 
 # Coding Standards
-Code formatting
+## Code formatting
 * Indent codes to separate and show where the control structures such as loop
 * Functions in the same page are separated with whitebars 
 * Codes will a have comments to explain the functions
@@ -58,7 +58,7 @@ Code formatting
 
     The function is separated by whitespace with proper indent.
 
-Naming
+## Naming
 * Variable names are consistent and has the same naming scheme
 * Variable name will start will lower case letters
 * Variable name with 2 words will either get separated with underscore(_) or the second letter starts with upper case letter
