@@ -25,7 +25,7 @@ Code formatting
 * Functions in the same page are separated with whitebars 
 * Codes will a have comments to explain the functions
 * Example:
-            > foreach (Position obstacle in obstacles)
+            `foreach (Position obstacle in obstacles)
             {
                 Console.ForegroundColor = ConsoleColor.Cyan;
                 Console.SetCursorPosition(obstacle.col, obstacle.row);
@@ -36,7 +36,7 @@ Code formatting
             for (int i = 0; i <= 5; i++)
             {
                 snakeElements.Enqueue(new Position(0, i));
-            }
+            }`
 
     The function is separated by whitespace with proper indent.
 
