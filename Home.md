@@ -54,3 +54,5 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
             int lastFoodTime = 0;
             int foodDissapearTime = 8000;
             int negativePoints = 0;
+
+## Object-Oriented Programming
