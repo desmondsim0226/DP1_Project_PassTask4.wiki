@@ -25,8 +25,10 @@ _Figure 2_
 
 _Figure 3_
 <img src ="https://user-images.githubusercontent.com/44191364/79187620-6168dd80-7e4f-11ea-98e5-cc6f95b3cd68.PNG" />
-Figures 2 and 3 show that the team has tried up the game and collected same amount of food. The 
+Figures 2 and 3 show that the team has tried up the game and collected the same amount of food, the game over screen will show up after the player loses the game either by the snake colliding with itself or the snake colliding with obstacles. The bugs will be the scoring system, it is not consistent and will confuse the player's game experience.
 
+
+this is the game over scene after the player loses the game either by the snake colliding with itself or the snake colliding with obstacles
 
 
 
