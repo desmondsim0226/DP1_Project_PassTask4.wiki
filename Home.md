@@ -98,4 +98,4 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
                     byte up = 3;
                     int lastFoodTime = 0;
 
-The class Program should be separated from the main and make a new class file called Program.
+The class Program should be separated from the main and make a new class file called Program. The main will initialized or create objects instead of initializing variables such as lastFoodTime. lastFoodTime will be initialized in Program class. 
