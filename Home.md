@@ -25,7 +25,7 @@ _Figure 2_
 
 _Figure 3_
 <img src ="https://user-images.githubusercontent.com/44191364/79187620-6168dd80-7e4f-11ea-98e5-cc6f95b3cd68.PNG" />
-
+Figures 2 and 3 show that the team has tried up the game and collected same amount of food. The 
 
 
 
