@@ -12,7 +12,10 @@ The team is given the project titled, Snake. The team is tasked to understand th
 Next, the team also has to create a new repository in Github for the program. The wiki page consists of a simple introduction to the game and project details. Moreover, the Wiki page also used to document the issues discovered and the changes made of the team. Furthermore, the team is required to add some comments to the codes to give some explanations and possibly some issues or bugs and produce a report from it. All in all, these are the team's goal will require the team to show involvement of each team member in contributing for the project.
 
 # Bugs of the Game Code
+There are several times that the team has tried up the Snake game and tried to run it. Everything was fine during the game is running. After the testing, the team has come out with some issues and bugs for the Snake game which is the scoring system.
+Example:
 
+img scr
 
 
 
