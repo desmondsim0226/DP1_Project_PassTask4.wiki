@@ -21,6 +21,7 @@ _Figure 1_
 The score is 0 when the player did collect the food
 
 _Figure 2_
+<img src = "https://user-images.githubusercontent.com/44191364/79187565-341c2f80-7e4f-11ea-8abf-b0a059720ca6.PNG" />
 
 _Figure 3_
 
