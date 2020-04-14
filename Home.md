@@ -15,10 +15,17 @@ Next, the team also has to create a new repository in Github for the program. Th
 There are several times that the team has tried up the Snake game and tried to run it. Everything was fine during the game is running. After the testing, the team has come out with some issues and bugs for the Snake game which is the scoring system.
 
 Example:
+
 _Figure 1_
 <img src= "https://user-images.githubusercontent.com/44191364/79187209-49dd2500-7e4e-11ea-8c84-b598a37b15e9.PNG" />
+The score is 0 when the player did collect the food
 
-The score is 0 when the player did collect the food 
+_Figure 2_
+
+_Figure 3_
+
+
+
 
 
 
