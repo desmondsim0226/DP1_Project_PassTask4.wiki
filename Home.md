@@ -21,81 +21,20 @@ Next, the team also has to create a new repository in Github for the program. Th
 
 
 # Bugs of the Game Code
-There are several times that the team has tried up the Snake game and tried to run it. Everything was fine during the game is running. After the testing, the team has come out with some issues and bugs for the Snake game which is the scoring system.
+After some testing, the team has found out about some issues and bugs from the game, one of it being the scoring system.
+This was seen when the team tried the game multiple times and found out that the score were always inconsistent with the amount of food the snake ate. The game over screen will show inconsistent scores and will confuse the player's gaming experience.
+
 
 Example:
 
 _Figure 1_
 <img src= "https://user-images.githubusercontent.com/44191364/79187209-49dd2500-7e4e-11ea-8c84-b598a37b15e9.PNG" />
-The score is 0 when the player did collect the food
+As seen from above, the game over screen shows that the score is 0 even the snake has collected the food
 
 _Figure 2_
 <img src = "https://user-images.githubusercontent.com/44191364/79187565-341c2f80-7e4f-11ea-8abf-b0a059720ca6.PNG" />
+This shows the score of the snake after eating a set amount of food
 
 _Figure 3_
 <img src ="https://user-images.githubusercontent.com/44191364/79187620-6168dd80-7e4f-11ea-98e5-cc6f95b3cd68.PNG" />
-Figures 2 and 3 show that the team has tried up the game and collected the same amount of food, the game over screen will show up after the player loses the game either by the snake colliding with itself or the snake colliding with obstacles. The bugs will be the scoring system, it is not consistent and will confuse the player's game experience.
-
-
-this is the game over scene after the player loses the game either by the snake colliding with itself or the snake colliding with obstacles
-
-
-
-# Code (Snake Game)
-The code is complete and functional but it is not perfect. Ideas and improvement can be added into the code to make it better.
-
-The code is a Snake Game whereby the player takes control of a snake to avoid obstacles and eat as much food as possible.
-
-# Coding Standards
-## Code formatting
-* Indent codes to separate and show where the control structures such as loop
-* Functions in the same page are separated with whitebars 
-* Codes will a have comments to explain the functions
-* Example:
-
-            foreach (Position obstacle in obstacles)
-            {
-                Console.ForegroundColor = ConsoleColor.Cyan;
-                Console.SetCursorPosition(obstacle.col, obstacle.row);
-                Console.Write("=");
-            }
-
-            Queue<Position> snakeElements = new Queue<Position>();
-            for (int i = 0; i <= 5; i++)
-            {
-                snakeElements.Enqueue(new Position(0, i));
-            }
-
-    The function is separated by whitespace with proper indent.
-
-## Naming
-* Variable names are consistent and has the same naming scheme
-* Variable name will start will lower case letters
-* Variable name with 2 words will either get separated with underscore(_) or the second letter starts with upper case letter
-* Example:
-
-            byte down = 2;
-            byte up = 3;
-            int lastFoodTime = 0;
-            int foodDissapearTime = 8000;
-            int negativePoints = 0;
-
-## Object-Oriented Programming
-* Split class into different class file along with its attributes
-* Use main to create objects based on the class
-* Class can be used as templates to create objects from it
-* Easier to maintain the program
-* Example:
-
-          class Program
-          {
-                //the main compiler
-                static void Main(string[] args)
-                {  
-                    byte right = 0;
-                    byte left = 1;
-                    byte down = 2;
-                    byte up = 3;
-                    int lastFoodTime = 0;
-
-The class Program should be separated from the main and make a new class file called Program. The main will initialized or create objects instead of initializing variables such as lastFoodTime. lastFoodTime will be initialized in Program class. 
+This shows the score of the snake after eating the same amount of food as the one in figure 2 but it has a different score.
