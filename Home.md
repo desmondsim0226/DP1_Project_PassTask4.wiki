@@ -87,7 +87,7 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
 * Easier to maintain the program
 * Example:
 
-         `class Program
+          class Program
           {
                 //the main compiler
                 static void Main(string[] args)
@@ -96,6 +96,6 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
                     byte left = 1;
                     byte down = 2;
                     byte up = 3;
-                    int lastFoodTime = 0;`
+                    int lastFoodTime = 0;
 
 The class Program should be separated from the main and make a new class file called Program.
