@@ -85,3 +85,17 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
 * Use main to create objects based on the class
 * Class can be used as templates to create objects from it
 * Easier to maintain the program
+* Example:
+
+    class Program
+    {
+        //the main compiler
+        static void Main(string[] args)
+        {
+            byte right = 0;
+            byte left = 1;
+            byte down = 2;
+            byte up = 3;
+            int lastFoodTime = 0;
+
+The class Program should be separated from the main and make a new class file called Program.
