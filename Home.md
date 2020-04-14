@@ -24,7 +24,7 @@ _Figure 2_
 <img src = "https://user-images.githubusercontent.com/44191364/79187565-341c2f80-7e4f-11ea-8abf-b0a059720ca6.PNG" />
 
 _Figure 3_
-
+<img src ="https://user-images.githubusercontent.com/44191364/79187620-6168dd80-7e4f-11ea-98e5-cc6f95b3cd68.PNG" />
 
 
 
