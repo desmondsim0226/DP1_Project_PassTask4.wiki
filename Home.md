@@ -83,3 +83,5 @@ The code is a Snake Game whereby the player takes control of a snake to avoid ob
 ## Object-Oriented Programming
 * Split class into different class file along with its attributes
 * Use main to create objects based on the class
+* Class can be used as templates to create objects from it
+* Easier to maintain the program
