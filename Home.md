@@ -20,7 +20,7 @@ Next, the team also has to create a new repository in Github for the program. Th
 6.	The player can’t keep track of the score while in-game and can only know during the end
 
 
-# Bugs of the Game Code
+# Bugs of the Game
 After some testing, the team has found out about some issues and bugs from the game, one of it being the scoring system.
 This was seen when the team tried the game multiple times and found out that the score were always inconsistent with the amount of food the snake ate. The game over screen will show inconsistent scores and will confuse the player's gaming experience.
 
